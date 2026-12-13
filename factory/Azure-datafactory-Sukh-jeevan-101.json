@@ -1,0 +1,16 @@
+{
+	"name": "Azure-datafactory-Sukh-jeevan-101",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bb65bce1-be06-4ade-9f58-888125ada226",
+		"tenantId": "15189fe6-999f-4ff1-826a-3ef921db3314"
+	}
+}

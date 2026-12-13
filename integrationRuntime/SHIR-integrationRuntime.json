@@ -1,0 +1,6 @@
+{
+	"name": "SHIR-integrationRuntime",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}
